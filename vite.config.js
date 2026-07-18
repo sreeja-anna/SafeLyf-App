@@ -5,6 +5,7 @@ import db from '@db/vite-plugin'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/SafeLyf-App/', 
   plugins: [
     db({
       // Support for legacy code that imports the SDK with @/integrations, @/entities, etc.
